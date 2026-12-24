@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 167,
-    "timeDay": 323,
-    "timeWeek": 178,
-    "timeMonth": 151,
+    "timeDay": 180,
+    "timeWeek": 187,
+    "timeMonth": 152,
     "timeYear": 165,
     "dailyMinutesDown": {}
   },
@@ -23,15 +23,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/danielkueffler.de.ico",
     "slug": "daniels-photo-blog",
     "status": "up",
-    "uptime": "98.68%",
+    "uptime": "98.69%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.71%",
-    "time": 917,
-    "timeDay": 1069,
-    "timeWeek": 967,
-    "timeMonth": 981,
+    "time": 918,
+    "timeDay": 1059,
+    "timeWeek": 996,
+    "timeMonth": 984,
     "timeYear": 921,
     "dailyMinutesDown": {
       "2026-05-12": 1152,
@@ -52,7 +52,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/yoga-amelie.de.ico",
     "slug": "amelies-yoga-page",
     "status": "down",
-    "uptime": "32.63%",
+    "uptime": "32.60%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -63,7 +63,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 274,
+      "2026-12-24": 281,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -426,8 +427,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   },
   {
@@ -442,10 +442,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 200,
-    "timeDay": 188,
-    "timeWeek": 197,
-    "timeMonth": 181,
-    "timeYear": 202,
+    "timeDay": 224,
+    "timeWeek": 206,
+    "timeMonth": 183,
+    "timeYear": 203,
     "dailyMinutesDown": {}
   },
   {
@@ -460,10 +460,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 182,
-    "timeDay": 247,
-    "timeWeek": 203,
-    "timeMonth": 193,
-    "timeYear": 182,
+    "timeDay": 347,
+    "timeWeek": 231,
+    "timeMonth": 198,
+    "timeYear": 183,
     "dailyMinutesDown": {}
   }
 ]
