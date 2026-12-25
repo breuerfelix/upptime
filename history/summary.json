@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 167,
-    "timeDay": 180,
-    "timeWeek": 187,
-    "timeMonth": 152,
+    "timeDay": 110,
+    "timeWeek": 178,
+    "timeMonth": 153,
     "timeYear": 165,
     "dailyMinutesDown": {}
   },
@@ -28,10 +28,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.71%",
-    "time": 918,
-    "timeDay": 1059,
-    "timeWeek": 996,
-    "timeMonth": 984,
+    "time": 917,
+    "timeDay": 819,
+    "timeWeek": 958,
+    "timeMonth": 970,
     "timeYear": 921,
     "dailyMinutesDown": {
       "2026-05-12": 1152,
@@ -52,7 +52,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/yoga-amelie.de.ico",
     "slug": "amelies-yoga-page",
     "status": "down",
-    "uptime": "32.60%",
+    "uptime": "32.57%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -63,7 +63,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 281,
+      "2026-12-25": 262,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -426,8 +427,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -442,9 +442,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 200,
-    "timeDay": 224,
-    "timeWeek": 206,
-    "timeMonth": 183,
+    "timeDay": 189,
+    "timeWeek": 209,
+    "timeMonth": 186,
     "timeYear": 203,
     "dailyMinutesDown": {}
   },
@@ -460,9 +460,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 182,
-    "timeDay": 347,
-    "timeWeek": 231,
-    "timeMonth": 198,
+    "timeDay": 122,
+    "timeWeek": 219,
+    "timeMonth": 200,
     "timeYear": 183,
     "dailyMinutesDown": {}
   }
